@@ -2,6 +2,8 @@
 
 * Collaboration
     * [Code Share](https://codeshare.io)
+* Data Manipulation And Data Analysis
+    * [CyberChef][1] - a web app for encryption, encoding, compression and data analysis.
 * Date/Time
     * [Online Timestamp Converter](http://www.epochconverter.com/)
     * [Milliseconds since Unix Epoch](http://currentmillis.com/)
@@ -86,3 +88,5 @@
 * Language Ranking:
     * [TIOBE Index](https://www.tiobe.com/tiobe-index/)
     * [PYPL: PopularitY of Programming Language](http://pypl.github.io/PYPL.html)
+
+[1]: https://gchq.github.io/CyberChef/
