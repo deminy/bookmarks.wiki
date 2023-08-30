@@ -48,6 +48,7 @@
 * [keep a changelog](https://keepachangelog.com): Don’t let your friends dump git logs into changelogs.
 * [Read the Docs](https://readthedocs.org/): Read the Docs simplifies software documentation by automating building, versioning, and hosting of your docs for you.
 * [tldr](https://tldr.sh): Simplified and community-driven man pages.
+* [GitHub Wiki TOC generator]
 
 # Self-Learning
 
@@ -90,3 +91,4 @@
     * [PYPL: PopularitY of Programming Language](http://pypl.github.io/PYPL.html)
 
 [1]: https://gchq.github.io/CyberChef/
+[GitHub Wiki TOC generator]: https://ecotrust-canada.github.io/markdown-toc/
